@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff"><title>Lime · Дневник питания</title>
+<link rel="manifest" href="lime.webmanifest"><link rel="icon" href="192.png"><link rel="apple-touch-icon" href="192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<header><b class="brand"><i></i>Lime</b><button onclick="settings()">Нормы <span>⚙</span></button></header>
+<div class="line"><button onclick="shiftDay(-1)" aria-label="Предыдущий день">‹</button><label id="dayLabel"><strong id="dayText"></strong> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><input type="date" id="day" aria-label="Дата" onchange="if(this.value)showDay(this.value)"></label><button id="next" onclick="shiftDay(1)" aria-label="Следующий день">›</button></div>
+<section id="balance">Загрузка дневника…</section>
+<h2>Приёмы пищи</h2><div id="history"></div>
+<footer class="row"><button class="primary" onclick="editor()">＋ Добавить блюдо</button><button class="mic" aria-label="Диктовать блюдо" title="Диктовать блюдо" onclick="editor();voicePanel()"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></button></footer>
+</main>
+<dialog id="sheet"></dialog>
+<script src="lime.js"></script>
+</body></html>
